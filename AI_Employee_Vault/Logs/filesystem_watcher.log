@@ -1,0 +1,3 @@
+2026-02-24 02:43:18,248 - DropFolderHandler - INFO - New file detected: test-terminal.txt
+2026-02-24 02:43:18,256 - DropFolderHandler - INFO - File processed: test-terminal.txt
+2026-02-23T21:49:10Z - Processed TEST_TASK and FILE_test-terminal tasks
